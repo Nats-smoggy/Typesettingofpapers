@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Academic Table Styles (Standard Solid Grid) */
+.prose .academic-content table,
+.academic-content table {
+  border: 1px solid #000 !important;
+  border-collapse: collapse !important;
+  width: 100%;
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+}
+
+.prose .academic-content thead,
+.academic-content thead {
+  border-bottom: 1px solid #000 !important;
+}
+
+.prose .academic-content thead th,
+.academic-content thead th,
+.prose .academic-content tbody td,
+.academic-content tbody td {
+  border: 1px solid #000 !important;
+  padding: 0.75em 1em;
+  text-align: center;
+}
+
+.prose .academic-content tbody tr,
+.academic-content tbody tr {
+  border-bottom: 1px solid #000 !important;
+}
+
+/* Superscript styling for citations */
+.academic-content sup {
+  font-size: 0.75em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  top: -0.5em;
+}
